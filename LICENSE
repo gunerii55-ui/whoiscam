@@ -1,0 +1,9 @@
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+Copyright 2026 Furkan Guneri (WhoIsCam)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use these configuration and integration wrapper files except in compliance with the License.
+Note: The pre-compiled WhoIsCam Core Engine container image (ghcr.io/gunerii55-ui/whoiscam-*) is subject to the WhoIsCam Free & Pro Commercial License terms.
