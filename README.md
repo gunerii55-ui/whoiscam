@@ -5,7 +5,7 @@
 
 [![Home Assistant Add-on](https://img.shields.io/badge/Home%20Assistant-Add--on-41BDF5?logo=homeassistant&logoColor=white)](#installation-home-assistant-os)
 [![Docker Ready](https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](#installation-standalone-docker)
-[![Website](https://img.shields.io/badge/Website-WhoIsCam-1f6feb)](https://gunerii55-ui.github.io/whoiscam/)
+[![Website](https://img.shields.io/badge/Website-WhoIsCam-1f6feb)](https://gunerii55-ui.github.io/)
 
 ---
 
@@ -38,6 +38,8 @@ WhoIsCam's core engine runs **100% locally on your own hardware** with zero clou
 | **Two-Way Camera Speaker Exit Reminders & Concierge** | — | ✅ |
 | **Child Leaving Alone Instant Video Alert** | — | ✅ |
 | **Zero-SD-Wear RAM MP4 Clips & Telegram Delivery** | — | ✅ |
+
+**Get WhoIsCam Pro:** [$49 Lifetime License (100% offline forever)](https://gunerii.gumroad.com/l/whoiscam-pro) • [$4.99/mo Subscription](https://gunerii.gumroad.com/l/whoiscam-monthly) • [Official Website](https://gunerii55-ui.github.io/)
 
 ---
 
