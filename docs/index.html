@@ -131,7 +131,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 WhoIsCam • Support: <a href="mailto:gunerii55@gmail.com">gunerii55@gmail.com</a></span>
+      <span>© 2026 WhoIsCam (Furkan Güneri) • Support: <a href="mailto:gunerii55@gmail.com">gunerii55@gmail.com</a></span>
       <nav class="footer-links" aria-label="Legal">
         <a href="./terms.html">Terms of Service</a>
         <a href="./privacy.html">Privacy Policy</a>
@@ -140,5 +140,50 @@
       </nav>
     </div>
   </footer>
+
+  <p id="checkout-notice" role="status" aria-live="polite" hidden style="max-width:720px;margin:0 auto 24px;padding:12px 16px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:14px;text-align:center;"></p>
+
+  <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+  <script>
+    (function () {
+      var PRICES = {
+        "checkout-lifetime": "pri_01m8sjdbf2c27veqgza9cf61q1",
+        "checkout-monthly": "pri_01m8sjfr8bqyscnatcy341vjj5"
+      };
+      var notice = document.getElementById("checkout-notice");
+      function showFallback() {
+        if (!notice) return;
+        notice.innerHTML = 'Online checkout is completing final verification. Email <a href="mailto:gunerii55@gmail.com?subject=WhoIsCam%20Pro%20License">gunerii55@gmail.com</a> for immediate access.';
+        notice.hidden = false;
+        notice.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      if (window.Paddle) {
+        try {
+          window.Paddle.Initialize({
+            token: "live_33bb29520e240c383f6cef95a04",
+            eventCallback: function (ev) {
+              if (ev && ev.name === "checkout.error") {
+                try { window.Paddle.Checkout.close(); } catch (_) {}
+                showFallback();
+              }
+            }
+          });
+        } catch (_) {}
+      }
+      Object.keys(PRICES).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.addEventListener("click", function (e) {
+          if (!window.Paddle || !window.Paddle.Checkout) return;
+          e.preventDefault();
+          try {
+            window.Paddle.Checkout.open({ items: [{ priceId: PRICES[id], quantity: 1 }] });
+          } catch (_) {
+            showFallback();
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
