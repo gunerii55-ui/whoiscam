@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (2026-12-02)
+- Switched Pro commercial licensing to native Gumroad License Verification API (`api.gumroad.com/v2/licenses/verify`) with 3-device household seat tracking, refund/chargeback enforcement, and 100% offline HMAC-sealed Lifetime guarantee.
+- Updated official website (`https://gunerii55-ui.github.io/`) with one-step Gumroad overlay checkout (`gumroad.js`) and bumped static cache-busting assets to `v0.1.2`.
+
 ## 0.1.1 (2026-12-01)
 - UniFi/Linear minimalist redesign with single-row sticky glass header, custom drag-and-drop photo dropzones, face avatars, and synchronized darkened spotlight walkthrough tour.
 - Auto browser language detection (`en`/`tr`) with zero-flash English default and full TR/EN parity.

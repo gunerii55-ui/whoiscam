@@ -1,5 +1,5 @@
 name: "WhoIsCam"
-version: "0.1.1"
+version: "0.1.2"
 slug: "whoiscam"
 description: "Local Face & Back-View Outfit Recognition + Two-Way Voice Concierge for RTSP Cameras (No Coral TPU Required)"
 url: "https://github.com/gunerii55-ui/whoiscam"
