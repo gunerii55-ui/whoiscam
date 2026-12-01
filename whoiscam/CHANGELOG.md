@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 (2026-12-01)
+- UniFi/Linear minimalist redesign with single-row sticky glass header, custom drag-and-drop photo dropzones, face avatars, and synchronized darkened spotlight walkthrough tour.
+- Auto browser language detection (`en`/`tr`) with zero-flash English default and full TR/EN parity.
+- Tapo & Reolink brand setup wizard, in-place Camera Edit (`PATCH` zones / password-preserving `PUT`), and zero plaintext RTSP password leaks.
+- 10-second `ntfy.sh` / Webhook push notifications + Test Alert button + granular Notification Rules (Stranger, Child/Protected Alone Exit, Family Activity).
+- Inline MP4 Event Clip modal player, date/camera/search history filter, `Protected / Elderly` role, `Stranger` voice warning target, 3/7/30-day retention & clear data, native delete confirmation dialogs, and Free tier expanded to **3 Person Profiles** + 100% offline lifetime Pro guarantee.
+
 ## 0.1.0 (2026-11-26)
 - Initial release of WhoIsCam Home Assistant Add-on & Standalone Docker Engine.
 - Local CPU-only YuNet + Consensus SFace 128-D face recognition (zero Coral TPU or GPU required).
