@@ -32,7 +32,7 @@ WhoIsCam's core engine runs **100% locally on your own hardware** with zero clou
 | Visual Mirror Masking & Exit Vector Canvas | ✅ | ✅ |
 | `WhoIs` Active Enrollment Queue & HA Sensor State | ✅ | ✅ |
 | Enrolled Cameras | Up to **1** | **Unlimited** |
-| Enrolled Person Profiles | Up to **2** | **Unlimited** |
+| Enrolled Person Profiles | Up to **3** | **Unlimited** |
 | **16-Hour Back-View Daily Outfit ReID** | — | ✅ |
 | **Two-Way Camera Speaker Exit Reminders & Concierge** | — | ✅ |
 | **Child Leaving Alone Instant Video Alert** | — | ✅ |
