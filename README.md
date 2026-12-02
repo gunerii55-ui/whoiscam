@@ -7,6 +7,8 @@
 [![Docker Ready](https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](#installation-standalone-docker)
 [![Website](https://img.shields.io/badge/Website-WhoIsCam-1f6feb)](https://gunerii55-ui.github.io/)
 
+![WhoIsCam Camera Studio — Tapo C222 Mirror Mask & Exit Arrow](https://gunerii55-ui.github.io/whoiscam-studio-demo.png)
+
 ---
 
 ## Why WhoIsCam?
