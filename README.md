@@ -47,12 +47,14 @@ WhoIsCam's core engine runs **100% locally on your own hardware** with zero clou
 
 ## Installation (Home Assistant OS)
 
-1. In Home Assistant, go to **Settings → Add-ons → Add-on Store → ⋮ (Top Right) → Repositories**.
-2. Paste:
+[![Open your Home Assistant instance and show the add app repository dialog with a pre-filled URL.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fgunerii55-ui%2Fwhoiscam)
+
+Or add manually in **Settings → Apps (formerly Add-ons) → Install app → ⋮ (Top Right) → Repositories**:
+1. Paste:
    ```text
    https://github.com/gunerii55-ui/whoiscam
    ```
-3. Install **WhoIsCam**, click **Start**, and enable **Show in sidebar**.
+2. Install **WhoIsCam**, click **Start**, and enable **Show in sidebar**.
 
 ---
 
