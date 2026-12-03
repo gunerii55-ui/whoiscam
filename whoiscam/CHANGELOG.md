@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3 (2026-12-03)
+- Camera Setup Wizard now automatically populates low-CPU substreams (`stream2` for Tapo, `h264Preview_01_sub` for Reolink) alongside the main stream, cutting Raspberry Pi 5 CPU load during motion polling with zero extra configuration.
+
 ## 0.1.2 (2026-12-02)
 - Switched Pro commercial licensing to native Gumroad License Verification API (`api.gumroad.com/v2/licenses/verify`) with 3-device household seat tracking, refund/chargeback enforcement, and 100% offline HMAC-sealed Lifetime guarantee.
 - Updated official website (`https://gunerii55-ui.github.io/`) with one-step Gumroad overlay checkout (`gumroad.js`) and bumped static cache-busting assets to `v0.1.2`.
