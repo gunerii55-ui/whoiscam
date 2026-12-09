@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-09)
+- **16-Hour Back-View Outfit ReID is now FREE forever in Community Edition** (1 camera, 3 person profiles) so anyone on a Raspberry Pi or mini PC can test full hallway entry + back-view exit recognition out of the box with no paywall and no Coral TPU.
+- Added animated pipeline walkthrough demo (`whoiscam-demo.gif`), Tapo/Reolink/ONVIF compatibility matrix, and full SEO/OpenGraph metadata.
+
 ## 0.1.3 (2026-12-03)
 - Camera Setup Wizard now automatically populates low-CPU substreams (`stream2` for Tapo, `h264Preview_01_sub` for Reolink) alongside the main stream, cutting Raspberry Pi 5 CPU load during motion polling with zero extra configuration.
 
