@@ -13,7 +13,7 @@
 
 ## Why WhoIsCam?
 
-Most smart home camera setups force an painful choice: pay forever for cloud subscriptions that upload indoor footage to third-party servers, or maintain a heavy 3-container stack (`Frigate` + `Double Take` + `CompreFace` + hardware Coral TPU) that **still fails whenever someone walks toward the door with their back turned to the camera**.
+Most smart home camera setups force a painful choice: pay forever for cloud subscriptions that upload indoor footage to third-party servers, or maintain a heavy 3-container stack (`Frigate` + `Double Take` + `CompreFace` + hardware Coral TPU) that **still fails whenever someone walks toward the door with their back turned to the camera**.
 
 **WhoIsCam solves hallway and entryway reality in one lightweight container:**
 
@@ -22,6 +22,17 @@ Most smart home camera setups force an painful choice: pay forever for cloud sub
 3. **Visual Mirror & Exclusion Masking + Single-Arrow Exit Vector:** Draw ignore boxes over hallway mirrors/TVs and drag one arrow toward your door—works with any camera mounting angle.
 4. **Google Photos–Style `WhoIs` Active Learning Queue:** Blurry, motion-smeared, and reflection frames are rejected automatically; clean unknown faces land in a 1-click enrollment queue.
 5. **Zero SD-Card Wear (`/dev/shm` RAM Clips):** Event MP4 clips are written directly to a bounded RAM ring buffer (`0 bytes` written to your Raspberry Pi SD card or SSD) and delivered on demand via Web UI or Telegram.
+
+---
+
+## Compatible Cameras & Hardware
+
+| Category | Supported Setup |
+| :--- | :--- |
+| **Cameras (RTSP / ONVIF)** | TP-Link Tapo (C200, C210, C220, C222, C310, etc.), Reolink, Hikvision, Dahua, Amcrest, and any standard RTSP/ONVIF camera |
+| **Two-Way Voice Backchannel** | Cameras supporting ONVIF/Tapo/Reolink two-way audio via embedded `go2rtc` |
+| **Compute Hardware** | Raspberry Pi 5 (`arm64`), Raspberry Pi 4, Intel N100 / Mini PCs, Linux x86_64 NAS — **no Coral TPU or GPU required** |
+| **Deployment** | Home Assistant OS App (Add-on) with native Ingress sidebar UI, or standalone Docker Compose |
 
 ---
 
