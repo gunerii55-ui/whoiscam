@@ -7,7 +7,7 @@
 [![Docker Ready](https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](#installation-standalone-docker)
 [![Website](https://img.shields.io/badge/Website-WhoIsCam-1f6feb)](https://gunerii55-ui.github.io/)
 
-![WhoIsCam Camera Studio — Tapo C222 Mirror Mask & Exit Arrow](https://gunerii55-ui.github.io/whoiscam-studio-demo.png)
+![WhoIsCam Camera Studio — Tapo C222 Mirror Mask & Exit Arrow](https://gunerii55-ui.github.io/whoiscam-demo.gif)
 
 ---
 
@@ -47,7 +47,7 @@ WhoIsCam's core engine runs **100% locally on your own hardware** with zero clou
 | `WhoIs` Active Enrollment Queue & HA Sensor State | ✅ | ✅ |
 | Enrolled Cameras | Up to **1** | **Unlimited** |
 | Enrolled Person Profiles | Up to **3** | **Unlimited** |
-| **16-Hour Back-View Daily Outfit ReID** | — | ✅ |
+| **16-Hour Back-View Daily Outfit ReID** | ✅ (1 cam) | ✅ (Unlimited) |
 | **Two-Way Camera Speaker Exit Reminders & Concierge** | — | ✅ |
 | **Child Leaving Alone Instant Video Alert** | — | ✅ |
 | **Zero-SD-Wear RAM MP4 Clips & Telegram Delivery** | — | ✅ |
