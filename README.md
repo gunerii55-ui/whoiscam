@@ -1,6 +1,6 @@
 # WhoIsCam 🛡️🎥
 
-**Turn any \$25 RTSP camera into a local Face + Back-View Outfit Recognition & Two-Way Voice Door Concierge.**  
+**Turn any $25 RTSP camera into a local Face + Back-View Outfit Recognition & Two-Way Voice Door Concierge.**  
 *100% Local Inference • No Coral TPU • No GPU • No Frigate Required • Runs on Raspberry Pi 5 & Mini PCs*
 
 [![Home Assistant Add-on](https://img.shields.io/badge/Home%20Assistant-Add--on-41BDF5?logo=homeassistant&logoColor=white)](#installation-home-assistant-os)
@@ -22,6 +22,8 @@ Most smart home camera setups force a painful choice: pay forever for cloud subs
 3. **Visual Mirror & Exclusion Masking + Single-Arrow Exit Vector:** Draw ignore boxes over hallway mirrors/TVs and drag one arrow toward your door—works with any camera mounting angle.
 4. **Google Photos–Style `WhoIs` Active Learning Queue:** Blurry, motion-smeared, and reflection frames are rejected automatically; clean unknown faces land in a 1-click enrollment queue.
 5. **Zero SD-Card Wear (`/dev/shm` RAM Clips):** Event MP4 clips are written directly to a bounded RAM ring buffer (`0 bytes` written to your Raspberry Pi SD card or SSD) and delivered on demand via Web UI or Telegram.
+
+![Standard Face AI vs. WhoIsCam Back-View Outfit Recognition](https://gunerii55-ui.github.io/whoiscam-comparison-hero.png)
 
 ---
 
