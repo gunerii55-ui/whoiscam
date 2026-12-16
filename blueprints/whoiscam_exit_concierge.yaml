@@ -1,0 +1,81 @@
+blueprint:
+  name: WhoIsCam — Hallway Exit Hazard Concierge (Voice + Notification)
+  description: >
+    Triggers when WhoIsCam detects a known person walking toward your front exit
+    (including back-view outfit ReID) while any monitored hazard sensor (stove,
+    open balcony/fridge door, unlocked back door, or forgotten iron plug) is ON.
+    Optionally sends a mobile push alert and speaks through your hallway camera.
+  domain: automation
+  source_url: https://github.com/gunerii55-ui/WhoIsCam/blob/main/blueprints/whoiscam_exit_concierge.yaml
+  input:
+    exit_trigger_entity:
+      name: Exit / Person Leaving Binary Sensor
+      description: Binary sensor or entity from WhoIsCam that turns ON when someone approaches the exit.
+      selector:
+        entity:
+          domain: binary_sensor
+    hazard_sensors:
+      name: Monitored Hazard Sensors (Stove / Door / Window / Plug)
+      description: One or more binary_sensors (or switches) that should warn the person leaving when ON.
+      selector:
+        entity:
+          multiple: true
+    notify_target:
+      name: Mobile Push Notification Service
+      description: e.g. notify.mobile_app_phone (leave empty to skip mobile push)
+      default: ""
+      selector:
+        text: {}
+    tts_camera_action:
+      name: Optional Camera Voice / Chime Action (Sequence)
+      description: Optional action sequence (for example rest_command or media_player.play_media on your hallway camera).
+      default: []
+      selector:
+        action: {}
+    cooldown_seconds:
+      name: Cooldown Between Warnings (seconds)
+      default: 90
+      selector:
+        number:
+          min: 15
+          max: 600
+          unit_of_measurement: s
+
+mode: single
+max_exceeded: silent
+
+variables:
+  hazards: !input hazard_sensors
+  notify_svc: !input notify_target
+  cooldown: !input cooldown_seconds
+
+trigger:
+  - platform: state
+    entity_id: !input exit_trigger_entity
+    to: "on"
+
+condition:
+  - condition: template
+    value_template: >
+      {{ hazards | expand | selectattr('state', 'in', ['on', 'open', 'true']) | list | length > 0 }}
+  - condition: template
+    value_template: >
+      {% set last = state_attr(this.entity_id, 'last_triggered') %}
+      {{ last is none or (as_timestamp(now()) - as_timestamp(last)) > cooldown }}
+
+action:
+  - variables:
+      active_names: >
+        {{ hazards | expand | selectattr('state', 'in', ['on', 'open', 'true']) | map(attribute='name') | list | join(', ') }}
+  - choose:
+      - conditions:
+          - condition: template
+            value_template: "{{ notify_svc | length > 0 }}"
+        sequence:
+          - service: "{{ notify_svc }}"
+            data:
+              title: "WhoIsCam Exit Check"
+              message: "Active alert while leaving: {{ active_names }}"
+  - choose:
+      - conditions: []
+        sequence: !input tts_camera_action
