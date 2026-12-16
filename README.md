@@ -6,6 +6,7 @@
 [![Home Assistant Add-on](https://img.shields.io/badge/Home%20Assistant-Add--on-41BDF5?logo=homeassistant&logoColor=white)](#installation-home-assistant-os)
 [![Docker Ready](https://img.shields.io/badge/Docker-amd64%20%7C%20arm64-2496ED?logo=docker&logoColor=white)](#installation-standalone-docker)
 [![Website](https://img.shields.io/badge/Website-WhoIsCam-1f6feb)](https://gunerii55-ui.github.io/)
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fgunerii55-ui%2FWhoIsCam%2Fmain%2Fblueprints%2Fwhoiscam_exit_concierge.yaml)
 
 ![WhoIsCam Camera Studio — Tapo C222 Mirror Mask & Exit Arrow](https://gunerii55-ui.github.io/whoiscam-demo.gif)
 
@@ -32,6 +33,13 @@ Most smart home camera setups force a painful choice: pay forever for cloud subs
 ![Standard Face AI vs. WhoIsCam Back-View Outfit Recognition](https://gunerii55-ui.github.io/whoiscam-comparison-hero.png)
 
 ---
+
+
+### 1-Click Home Assistant Blueprint (`blueprints/whoiscam_exit_concierge.yaml`)
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Fgunerii55-ui%2FWhoIsCam%2Fmain%2Fblueprints%2Fwhoiscam_exit_concierge.yaml)
+
+Drop-in Home Assistant automation that checks stoves, balcony doors, or smart plugs whenever WhoIsCam detects someone approaching the front exit (including 16h back-view outfit ReID).
 
 ## Compatible Cameras & Hardware
 
