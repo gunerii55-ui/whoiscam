@@ -95,3 +95,7 @@ docker compose up -d
 ```
 
 Open `http://<your-server-ip>:8099` to launch the visual setup wizard.
+
+
+> **[Pi 5 & Docker Sizing Calculator](https://gunerii55-ui.github.io/calculator.html)** — Estimate Raspberry Pi 5 / Pi 4 / N100 CPU, RAM & `/dev/shm` buffer and generate a matched `docker-compose.yml`.
+
