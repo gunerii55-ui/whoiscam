@@ -11,6 +11,12 @@
 
 ---
 
+### 18-Second Raspberry Pi 5 Demo (YouTube Shorts)
+
+[![Watch WhoIsCam Back-View ReID on YouTube Shorts](https://img.youtube.com/vi/VHCPhmMm6TY/hqdefault.jpg)](https://www.youtube.com/shorts/VHCPhmMm6TY)
+
+> **Watch in 18s:** [Face AI fails from behind—so my Pi 5 memorizes your OUTFIT (@LocalHomeStudio)](https://www.youtube.com/shorts/VHCPhmMm6TY)
+
 ## Why WhoIsCam?
 
 Most smart home camera setups force a painful choice: pay forever for cloud subscriptions that upload indoor footage to third-party servers, or maintain a heavy 3-container stack (`Frigate` + `Double Take` + `CompreFace` + hardware Coral TPU) that **still fails whenever someone walks toward the door with their back turned to the camera**.
